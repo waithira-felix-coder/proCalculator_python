@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# Virtual environment
+.venv/
+
+# Editor files
+.vscode/
+*.swp
+*.swo
+
+# PyQt build artifacts
+build/
+dist/
